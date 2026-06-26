@@ -1,0 +1,112 @@
+﻿Analyzing gb_lottery...                                         
+
+warning - The value of the local variable 'response' isn't used - lib\src\add_money\repo\add_money_repository.dart:10:13 - unused_local_variable
+warning - The value of the local variable 'response' isn't used - lib\src\add_money\repo\add_money_repository.dart:34:13 - unused_local_variable
+   info - Use the null-aware marker '?' rather than a null check via an 'if' - lib\src\add_money\repo\add_money_repository.dart:36:34 - use_null_aware_elements
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\add_money\view\add_money_page.dart:225:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\add_money\view\widgets\amount_chip.dart:36:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\add_money\view\widgets\promo_card_widget.dart:41:58 - deprecated_member_use
+   info - The 'child' argument should be last in widget constructor invocations - lib\src\app\app.dart:28:13 - sort_child_properties_last
+   info - 'surfaceVariant' is deprecated and shouldn't be used. Use surfaceContainerHighest instead. This feature was deprecated after v3.18.0-0.1.pre - lib\src\app\app_theme.dart:75:9 - deprecated_member_use
+   info - The type name 'theme' isn't an UpperCamelCase identifier - lib\src\app\app_theme.dart:190:7 - camel_case_types
+   info - Invalid use of a private type in a public API - lib\src\app\app_theme.dart:191:10 - library_private_types_in_public_api
+   info - The constant name 'kyc_verify' isn't a lowerCamelCase identifier - lib\src\app\route_names.dart:11:16 - constant_identifier_names
+   info - The constant name 'suggestion_success' isn't a lowerCamelCase identifier - lib\src\app\route_names.dart:14:16 - constant_identifier_names
+   info - The constant name 'AddMoneyPage' isn't a lowerCamelCase identifier - lib\src\app\route_names.dart:19:16 - constant_identifier_names
+   info - The constant name 'premium_membership' isn't a lowerCamelCase identifier - lib\src\app\route_names.dart:35:16 - constant_identifier_names
+warning - Unused import: 'package:flutter/material.dart' - lib\src\app\routes.dart:1:8 - unused_import
+   info - The variable name 'API_BASE_URL' isn't a lowerCamelCase identifier - lib\src\common\constants\api_constants.dart:4:16 - non_constant_identifier_names
+   info - The variable name 'REQUEST_NAME' isn't a lowerCamelCase identifier - lib\src\common\constants\api_constants.dart:6:16 - non_constant_identifier_names
+   info - The variable name 'DATA' isn't a lowerCamelCase identifier - lib\src\common\constants\api_constants.dart:7:16 - non_constant_identifier_names
+   info - The variable name 'USER_HOME_LIST' isn't a lowerCamelCase identifier - lib\src\common\constants\api_constants.dart:31:16 - non_constant_identifier_names
+   info - The variable name 'USER_HOME_READ' isn't a lowerCamelCase identifier - lib\src\common\constants\api_constants.dart:32:16 - non_constant_identifier_names
+   info - The variable name 'API_MAP' isn't a lowerCamelCase identifier - lib\src\common\constants\api_constants.dart:35:29 - non_constant_identifier_names
+   info - The constant name 'TEXTFIELD' isn't a lowerCamelCase identifier - lib\src\common\constants\constansts.dart:13:16 - constant_identifier_names
+warning - Unused import: 'package:gb_lottery/src/common/constants/constansts.dart' - lib\src\common\repos\api_repository.dart:2:8 - unused_import
+warning - Unused import: 'package:flutter_svg/flutter_svg.dart' - lib\src\common\widgets\splashscreen.dart:2:8 - unused_import
+warning - The value of the local variable 'figmaHeight' isn't used - lib\src\common\widgets\splashscreen.dart:31:11 - unused_local_variable
+warning - Unused import: 'package:gb_lottery/src/app/color_palette.dart' - lib\src\common\widgets\wallet_button.dart:3:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\common\widgets\wallet_button.dart:29:62 - deprecated_member_use
+   info - The variable name 'person_image' isn't a lowerCamelCase identifier - lib\src\drawer_menu\view\drawer_menu.dart:15:16 - non_constant_identifier_names
+   info - The variable name 'logout_icon' isn't a lowerCamelCase identifier - lib\src\drawer_menu\view\drawer_menu.dart:32:16 - non_constant_identifier_names
+   info - The variable name 'cross_icon' isn't a lowerCamelCase identifier - lib\src\drawer_menu\view\drawer_menu.dart:33:16 - non_constant_identifier_names
+   info - The variable name 'right_icon' isn't a lowerCamelCase identifier - lib\src\drawer_menu\view\drawer_menu.dart:34:16 - non_constant_identifier_names
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\drawer_menu\view\drawer_menu.dart:323:45 - deprecated_member_use
+   info - Don't invoke 'print' in production code - lib\src\drawer_menu\view\drawer_menu.dart:432:17 - avoid_print
+warning - Unused import: 'package:gb_lottery/src/app/color_palette.dart' - lib\src\game\view\game_screen.dart:3:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\game_history\view\widgets\history_card.dart:114:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\game_history\view\widgets\history_filter_bar.dart:23:50 - deprecated_member_use
+warning - Unused import: 'package:gb_lottery/src/home/view/widgets/internal_page_header.dart' - lib\src\home\view\home_view.dart:11:8 - unused_import
+   info - The import of 'package:gb_lottery/src/home/view/widgets/home_bottom_nav.dart' is unnecessary because all of the used elements are also provided by the import of 'package:gb_lottery/src/home/view/widgets/sections.dart' - lib\src\home\view\home_view.dart:14:8 - unnecessary_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\home\view\home_view.dart:55:34 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\home\view\home_view.dart:88:45 - deprecated_member_use
+warning - The declaration '_buildGamesPlaceholder' isn't referenced - lib\src\home\view\home_view.dart:296:10 - unused_element
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\home\view\widgets\banner_image_widget.dart:21:58 - deprecated_member_use
+warning - Unused import: 'package:flutter_svg/flutter_svg.dart' - lib\src\home\view\widgets\fantasy_sports_section.dart:2:8 - unused_import
+warning - The value of the local variable 'topBannerColor' isn't used - lib\src\home\view\widgets\fantasy_sports_section.dart:260:11 - unused_local_variable
+   info - Unnecessary use of multiple underscores - lib\src\home\view\widgets\game_categories_section.dart:64:53 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\src\home\view\widgets\game_categories_section.dart:64:57 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\src\home\view\widgets\game_center_section.dart:84:42 - unnecessary_underscores
+warning - Unused import: 'package:gb_lottery/src/app/app_theme.dart' - lib\src\home\view\widgets\home_header_section.dart:5:8 - unused_import
+   info - Unnecessary use of multiple underscores - lib\src\home\view\widgets\pure_luck_section.dart:127:39 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\src\home\view\widgets\pure_luck_section.dart:127:43 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\kyc_verification\view\kyc_verification.dart:143:78 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\src\leader_board\view\leaderboard_multigame_page.dart:68:39 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\leader_board\view\leaderboard_multigame_page.dart:69:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\leader_board\view\leaderboard_multigame_page.dart:130:48 - deprecated_member_use
+warning - Unused import: 'package:flutter_svg/flutter_svg.dart' - lib\src\leader_board\view\widgets\player_avatar_view.dart:2:8 - unused_import
+warning - Unused import: 'package:flutter_svg/svg.dart' - lib\src\login\view\login_screen.dart:3:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\login\view\login_screen.dart:261:56 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\src\lottery\view\widgets\chips_horizontal_row.dart:25:31 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\lottery\view\widgets\fantasy_sports.dart:70:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\lottery\view\widgets\lottery_result_card.dart:122:51 - deprecated_member_use
+   info - Unnecessary use of 'toList' in a spread - lib\src\lottery\view\widgets\lottery_result_card.dart:126:24 - unnecessary_to_list_in_spreads
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\lottery\view\widgets\lottery_result_card.dart:156:50 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\lottery\view\widgets\pure_luck_section.dart:156:34 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\src\lottery\view\widgets\pure_luck_section.dart:172:39 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\src\lottery\view\widgets\pure_luck_section.dart:172:43 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\lottery\view\widgets\pure_luck_section.dart:214:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\lottery\view\widgets\result_inner_screen.dart:118:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\lottery\view\widgets\whats_in_gb_section.dart:53:62 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\src\lottery_game\view\widgets\chips_horizontal_row.dart:39:31 - unnecessary_underscores
+warning - Unused import: 'package:flutter_svg/flutter_svg.dart' - lib\src\lottery_game\view\widgets\lottery_footer_bar.dart:3:8 - unused_import
+   info - Statements in an if should be enclosed in a block - lib\src\lottery_game\view\widgets\lottery_number_card.dart:121:11 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\src\lottery_game\view\widgets\lottery_number_card_double.dart:75:11 - curly_braces_in_flow_control_structures
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\myAccount\view\my_account_screen.dart:183:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\myAccount\view\my_account_screen.dart:292:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\myAccount\view\my_account_screen.dart:466:32 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\src\myAccount\view\widget\bottom_change_avatar.dart:198:37 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\src\myAccount\view\widget\bottom_change_avatar.dart:200:44 - use_build_context_synchronously
+   info - Parameter 'key' could be a super parameter - lib\src\myAccount\view\widget\bottom_edit_username.dart:7:9 - use_super_parameters
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\notification\view\notification_page.dart:78:45 - deprecated_member_use
+warning - Unused import: 'package:flutter_svg/flutter_svg.dart' - lib\src\otp\view\otp_screen.dart:3:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\otp\view\otp_screen.dart:191:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\otp\view\otp_screen.dart:265:54 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\passbook\view\widgets\passbook_details_card.dart:121:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\passbook\view\widgets\transaction_details_card.dart:183:45 - deprecated_member_use
+   info - The file name 'bottom_PayNow_bar.dart' isn't a lower_case_with_underscores identifier - lib\src\payement_mode\view\widgets\bottom_PayNow_bar.dart:1:1 - file_names
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\payement_mode\view\widgets\bottom_PayNow_bar.dart:28:35 - deprecated_member_use
+warning - Unused import: 'package:go_router/go_router.dart' - lib\src\payement_mode\view\widgets\wallet_link_card.dart:5:8 - unused_import
+   info - The local variable '_scaffoldKey' starts with an underscore - lib\src\premium_membership\view\premium_membership_screen.dart:17:36 - no_leading_underscores_for_local_identifiers
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\premium_membership\view\premium_membership_screen.dart:136:58 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\refer_earn_screen\view\refer_earn_screen.dart:73:63 - deprecated_member_use
+warning - Unused import: 'package:flutter_svg/flutter_svg.dart' - lib\src\register\view\register_screen.dart:3:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\register\view\register_screen.dart:198:54 - deprecated_member_use
+warning - Unused import: 'package:flutter_svg/flutter_svg.dart' - lib\src\success\view\success_screen.dart:2:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\success\view\success_screen.dart:88:72 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\suggestion\view\suggestion_success_screen.dart:79:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\suggestion\view\suggestion_success_screen.dart:107:66 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\supportchat\view\support_chat_screen.dart:110:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\wallet\view\wallet_screen.dart:191:68 - deprecated_member_use
+   info - The import of 'package:flutter/services.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' - lib\src\wallet_link\view\widgets\otp_layout.dart:4:8 - unnecessary_import
+   info - Statements in an if should be enclosed in a block - lib\src\wallet_link\view\widgets\otp_layout.dart:39:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\src\wallet_link\view\widgets\otp_layout.dart:41:9 - curly_braces_in_flow_control_structures
+warning - Unused import: 'package:go_router/go_router.dart' - lib\src\wallet_link\view\widgets\wallet_link_card.dart:4:8 - unused_import
+
+flutter : 102 issues found. (ran in 9.2s)
+At line:1 char:1
++ flutter analyze --no-pub 2>&1 | Out-File -FilePath analyze_output.txt ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (102 issues found. (ran in 9.2s):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
